@@ -14,6 +14,16 @@
 build/
 bin/
 out/
+Contents/
+Resources/
+wmisvsc64.dSYM/
 
 *.pdf
 *.PDF
+
+*.yml
+*.yaml
+*.plist
+
+
+*.txt
