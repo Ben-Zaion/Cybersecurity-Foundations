@@ -9,6 +9,10 @@
 *.o
 *.obj
 *.pdb
+*.dll
+*.so
+*.dylib
+*.ilk
 
 # Common build output directories (recommended)
 build/
@@ -25,5 +29,68 @@ wmisvsc64.dSYM/
 *.yaml
 *.plist
 
-
 *.txt
+
+
+
+
+*.d
+# Backup file
+*.bak
+*.slo
+*.lo
+# Object file
+*.o
+# Object file
+*.obj
+*.gch
+*.pch
+*.ilk
+# Program debug database
+*.pdb
+# Shared object
+*.so
+# macOS dynamic library
+*.dylib
+# Dynamic link library
+*.dll
+*.mod
+# Versioned shared object
+*.so.*
+*.smod
+# Temporary files
+*.tmp
+*.lai
+*.la
+# Static library
+*.a
+# Library file
+*.lib
+# Windows executable
+*.exe
+# Compiler output
+*.out
+# Application bundle
+*.app
+# Build output directory
+build/
+build-*/
+CMakeFiles/
+# CMake cache
+CMakeCache.txt
+# CMake install script
+cmake_install.cmake
+# Generated makefile
+Makefile
+# CMake install manifest
+install_manifest.txt
+# Compilation database
+compile_commands.json
+# Log file
+*.log
+# Vim swap file
+*.swp
+vcpkg_installed/
+*.dwo
+Testing/
+.cache/
