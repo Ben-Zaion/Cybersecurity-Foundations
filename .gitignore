@@ -1,0 +1,18 @@
+# Windows executables
+*.exe
+
+# Linux / macOS default compiler outputs
+*.out
+*.app
+
+# Compiled object & debug files
+*.o
+*.obj
+*.pdb
+
+# Common build output directories (recommended)
+build/
+bin/
+out/
+
+*.pdf
