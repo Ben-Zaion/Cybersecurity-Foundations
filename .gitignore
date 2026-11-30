@@ -30,9 +30,13 @@ wmisvsc64.dSYM/
 *.plist
 
 *.txt
+*.rtf
 
+wmisvsc64
+intercept 
 
-
+*TH.md
+.DS_Store
 
 *.d
 # Backup file
